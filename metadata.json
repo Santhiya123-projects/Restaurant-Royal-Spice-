@@ -1,0 +1,6 @@
+{
+  "name": "Royal Spice",
+  "description": "Royal Spice — Luxury fine dining restaurant website featuring online menu ordering, Local Storage cart, table reservations, gallery lightbox, seasonal offers, and contact experience built with HTML5, CSS3, Bootstrap 5, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

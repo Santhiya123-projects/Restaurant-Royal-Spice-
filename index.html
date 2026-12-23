@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Spice — Fine Dining &amp; Heritage Indian Cuisine</title>
+    <meta
+      name="description"
+      content="Experience Royal Spice: royal Indian fine dining crafted with aged basmati, copper-handi dum biryani, clay-oven kebabs, online ordering, and private table reservations."
+    />
+    <meta property="og:title" content="Royal Spice — Fine Dining &amp; Heritage Indian Cuisine" />
+    <meta
+      property="og:description"
+      content="Luxurious royal Indian dining with online menu ordering, curated tasting offers, and candlelit table reservations."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/royal-spice-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <!-- Loading Curtain -->
+    <div class="rs-preloader" aria-hidden="true">
+      <img src="assets/icons/royal-spice-mark.svg" alt="" class="rs-preloader-mark" />
+      <div class="rs-preloader-text">Royal Spice</div>
+      <div class="rs-preloader-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg rs-navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a class="rs-brand text-decoration-none" href="index.html">
+          <img src="assets/icons/royal-spice-mark.svg" alt="" class="rs-brand-icon" />
+          Royal Spice
+        </a>
+
+        <button
+          class="navbar-toggler rs-navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#royalNavbar"
+          aria-controls="royalNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <div class="collapse navbar-collapse rs-navbar-collapse" id="royalNavbar">
+          <ul class="navbar-nav mx-auto rs-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="rs-nav-actions">
+            <button
+              type="button"
+              class="rs-icon-btn"
+              data-open-search
+              aria-label="Search menu"
+              title="Search menu"
+            >
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+            <a href="cart.html" class="rs-icon-btn text-decoration-none" aria-label="Shopping cart">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span class="rs-cart-count" data-cart-count>0</span>
+            </a>
+            <a href="reservation.html" class="btn-rs-gold btn-rs-sm text-decoration-none">
+              Reserve Table
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="mainContent">
+      <!-- Hero Banner -->
+      <section class="rs-hero">
+        <div class="rs-hero-media">
+          <img
+            src="assets/images/hero-banquet.jpg"
+            alt="Candlelit dining table inside Royal Spice restaurant laid with copper biryani handi and tandoori kebabs"
+          />
+        </div>
+        <div class="rs-hero-scrim" aria-hidden="true"></div>
+
+        <div class="container rs-hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-8">
+              <div class="rs-kicker">Est. 1998 · Heritage Kitchen</div>
+              <h1 class="rs-hero-title">A Royal Feast Crafted with Timeless Spice</h1>
+              <p class="rs-hero-lead">
+                Step into an evening of slow-simmered copper handis, saffron-infused dum biryanis,
+                and charcoal-kissed tandoori delicacies served beneath warm brass candlelight.
+              </p>
+              <div class="d-flex flex-wrap align-items-center gap-3 rs-hero-actions">
+                <a href="menu.html" class="btn-rs-gold text-decoration-none">
+                  <i class="fa-solid fa-utensils" aria-hidden="true"></i> Explore Menu
+                </a>
+                <a href="reservation.html" class="btn-rs-outline text-decoration-none">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i> Book a Table
+                </a>
+              </div>
+              <div class="rs-hero-meta">
+                <span>Open Daily 11:30 AM – 11:00 PM</span>
+                <span class="rs-hero-meta-sep" aria-hidden="true">·</span>
+                <span>480 Heritage Avenue, Midtown</span>
+                <span class="rs-hero-meta-sep" aria-hidden="true">·</span>
+                <span>Private Dining &amp; Online Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Welcome to Royal Spice -->
+      <section class="rs-section">
+        <div class="container">
+          <div class="row align-items-stretch g-5 rs-reveal">
+            <div class="col-lg-6">
+              <div class="rs-frame-media">
+                <img
+                  src="assets/images/royal-vegetarian.jpg"
+                  alt="Hammered copper bowls of Dal Bukhara and Palak Paneer served with saffron pulao and laccha paratha"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+              <div class="rs-kicker">Welcome to Royal Spice</div>
+              <h2 class="rs-section-title">Where Palace Recipes Meet Contemporary Craft</h2>
+              <div class="rs-divider"></div>
+              <p>
+                For over two decades, Royal Spice has honored the culinary traditions of Hyderabad,
+                Awadh, and Old Delhi while bringing a refined contemporary sensibility to every
+                table. Our spice blends are roasted in small batches each morning, and our signature
+                lentils rest gently over embers for eighteen uninterrupted hours.
+              </p>
+              <p class="mb-4">
+                Whether you are gathering for an anniversary banquet, ordering a celebratory dinner
+                home, or discovering our weekday lunch thali, every dish arrives with unmistakable
+                depth, warmth, and hospitality.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="about.html" class="btn-rs-outline text-decoration-none">Read Our Story</a>
+                <a href="gallery.html" class="btn-rs-gold text-decoration-none">View Gallery</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width 4-Column Highlights Strip -->
+          <div class="rs-metric-strip mt-5 rs-reveal">
+            <div class="rs-metric-cell">
+              <div class="rs-metric-value">28+</div>
+              <div class="rs-metric-label">Signature dishes across 7 menus</div>
+            </div>
+            <div class="rs-metric-cell">
+              <div class="rs-metric-value">18 hrs</div>
+              <div class="rs-metric-label">Slow ember simmer for Dal Bukhara</div>
+            </div>
+            <div class="rs-metric-cell">
+              <div class="rs-metric-value">4.9 / 5</div>
+              <div class="rs-metric-label">Average guest dining rating</div>
+            </div>
+            <div class="rs-metric-cell">
+              <div class="rs-metric-value">1998</div>
+              <div class="rs-metric-label">Founding year of our flagship kitchen</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Dishes -->
+      <section class="rs-section rs-section-alt">
+        <div class="container">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 rs-reveal">
+            <div class="rs-section-header mb-0">
+              <div class="rs-kicker">Guest Favorites</div>
+              <h2 class="rs-section-title mb-2">Popular Dishes</h2>
+              <p class="rs-section-subtitle">
+                Time-honored signatures ordered nightly for both dining room service and home delivery.
+              </p>
+            </div>
+            <a href="menu.html" class="btn-rs-outline text-decoration-none">View Full Menu</a>
+          </div>
+
+          <div class="row g-4" id="popularDishesGrid"></div>
+        </div>
+      </section>
+
+      <!-- Special Offer Feature Banner -->
+      <section class="rs-section">
+        <div class="container">
+          <div class="rs-offer-banner rs-reveal">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                <div class="rs-kicker">Limited Evening Offer</div>
+                <h2 class="rs-section-title">Save 20% on Your First Online Feast</h2>
+                <p class="mb-4">
+                  Order any curated combo platter, dum biryani handi, or à la carte selection
+                  online and apply our signature evening code directly in your cart. Complimentary
+                  delivery is included on orders over $50.
+                </p>
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                  <span class="rs-promo-code" id="homePromoCode">ROYAL20</span>
+                  <button type="button" class="btn-rs-gold" data-copy-promo="ROYAL20">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i> Apply &amp; Copy Code
+                  </button>
+                  <a href="offers.html" class="btn-rs-outline text-decoration-none">See All Offers</a>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <img
+                  src="assets/images/biryani.jpg"
+                  alt="Steaming Hyderabadi Dum Biryani served in a hammered brass handi"
+                  class="w-100 h-100"
+                  style="object-fit: cover; min-height: 280px;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Today's Special Dishes -->
+      <section class="rs-section rs-section-alt">
+        <div class="container">
+          <div class="rs-section-header text-center rs-reveal">
+            <div class="rs-kicker justify-content-center">Chef Selection</div>
+            <h2 class="rs-section-title">Today's Special Dishes</h2>
+            <div class="rs-divider rs-divider-center"></div>
+            <p class="rs-section-subtitle">
+              Freshly prepared highlights chosen by Chef Arjun Mehta for this evening's service.
+            </p>
+          </div>
+          <div class="row g-4" id="todaysSpecialsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials -->
+      <section class="rs-section">
+        <div class="container">
+          <div class="rs-section-header text-center rs-reveal">
+            <div class="rs-kicker justify-content-center">Guest Voices</div>
+            <h2 class="rs-section-title">Memorable Evenings Shared</h2>
+            <div class="rs-divider rs-divider-center"></div>
+          </div>
+
+          <div class="row g-4 rs-reveal">
+            <div class="col-md-4">
+              <div class="rs-quote-card">
+                <div class="rs-stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="rs-quote-text">
+                  “The Hyderabadi Dum Biryani arrived sealed under pastry and filled the whole table
+                  with saffron and mint. Easily the finest dining room in the city.”
+                </p>
+                <div class="rs-quote-author">
+                  <strong>Priya Nair</strong>
+                  Architect · Anniversary Dinner
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="rs-quote-card">
+                <div class="rs-stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="rs-quote-text">
+                  “Their Dal Bukhara and garlic naan are extraordinary. We ordered the Maharaja
+                  Vegetarian Thali online and it arrived piping hot in thirty minutes.”
+                </p>
+                <div class="rs-quote-author">
+                  <strong>Daniel Brooks</strong>
+                  Product Director · Weekend Takeaway
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="rs-quote-card">
+                <div class="rs-stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="rs-quote-text">
+                  “From the velvet booths and warm brass lamps to the gold-leaf gulab jamun, every
+                  detail at Royal Spice feels thoughtfully composed.”
+                </p>
+                <div class="rs-quote-author">
+                  <strong>Ananya Rao</strong>
+                  Food Columnist · Tasting Menu
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Call to Action -->
+      <section class="rs-section pt-0">
+        <div class="container">
+          <div class="rs-glass-purple text-center p-4 p-md-5 rs-reveal">
+            <h2 class="rs-section-title mb-3">Reserve Your Evening at Royal Spice</h2>
+            <p class="mx-auto mb-4" style="max-width: 58ch;">
+              Join us for candlelit dining in our main hall or private plum-velvet lounge, or
+              explore our full kitchen menu for doorstep delivery.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a href="reservation.html" class="btn-rs-gold text-decoration-none">Reserve a Table</a>
+              <a href="menu.html" class="btn-rs-outline text-decoration-none">Order Online</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="rs-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a class="rs-brand text-decoration-none mb-3 d-inline-flex" href="index.html">
+              <img src="assets/icons/royal-spice-mark.svg" alt="" class="rs-brand-icon" />
+              Royal Spice
+            </a>
+            <p class="small" style="max-width: 34ch;">
+              Celebrating heritage Indian gastronomy with copper-handi craft, hand-ground spices,
+              and warm candlelit hospitality since 1998.
+            </p>
+            <div class="rs-social-links" aria-label="Social media">
+              <a href="contact.html" class="rs-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="contact.html" class="rs-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="contact.html" class="rs-social-btn" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="contact.html" class="rs-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <h3 class="rs-footer-title">Explore</h3>
+            <ul class="rs-footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Food Menu</a></li>
+              <li><a href="offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <h3 class="rs-footer-title">Guest Services</h3>
+            <ul class="rs-footer-links">
+              <li><a href="reservation.html">Table Reservation</a></li>
+              <li><a href="cart.html">Online Order Cart</a></li>
+              <li><a href="gallery.html">Food Gallery</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 col-lg-4">
+            <h3 class="rs-footer-title">Visit &amp; Hours</h3>
+            <ul class="rs-footer-links small">
+              <li class="text-slate-300"><i class="fa-solid fa-location-dot text-gold me-2"></i>480 Heritage Avenue, Midtown, NY 10018</li>
+              <li><a href="tel:+12125550198"><i class="fa-solid fa-phone text-gold me-2"></i>+1 (212) 555-0198</a></li>
+              <li><a href="mailto:reservations@royalspice.example"><i class="fa-solid fa-envelope text-gold me-2"></i>reservations@royalspice.example</a></li>
+              <li class="text-muted-rs"><i class="fa-regular fa-clock text-gold me-2"></i>Mon – Sun: 11:30 AM – 11:00 PM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rs-footer-bottom">
+          <span>&copy; <span id="currentYear">2026</span> Royal Spice Restaurant. All rights reserved.</span>
+          <span>Freshly crafted daily · Dine-in &amp; Online Ordering</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>
